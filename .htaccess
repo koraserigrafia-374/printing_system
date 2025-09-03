@@ -1,0 +1,21 @@
+# .htaccess - Versión MÍNIMA para máxima compatibilidad
+
+# Página de inicio
+DirectoryIndex index.php
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Proteger archivo de configuración
+<Files "config.php">
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Proteger base de datos
+<Files "*.sql">
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Fin del archivo
